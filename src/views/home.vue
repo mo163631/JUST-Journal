@@ -1,33 +1,6 @@
 <template>
   <div class="home">
-    <!-- ================= NAVBAR ================= -->
-    <nav class="navbar">
-      <div class="nav-container">
-        <div class="nav-brand">
-          <h1 class="logo">JUST Journal</h1>
-          <span class="tagline">Scientific Research Publishing</span>
-        </div>
-
-        <ul class="nav-links">
-          <router-link to="/" class="nav-link" exact>Home</router-link>
-          <!-- <router-link to="/research" class="nav-link">Research</router-link>
-          <router-link to="/authors" class="nav-link">Authors</router-link> -->
-          <router-link to="/about" class="nav-link">About</router-link>
-          <router-link to="/policies" class="nav-link">Policies</router-link>
-        </ul>
-
-        <div class="nav-actions">
-          <div class="search-box">
-            <input type="text" placeholder="Search articles..." />
-            <button>Search</button>
-          </div>
-
-          <router-link to="/login" class="btn-outline">Login</router-link>
-          <router-link to="/signup" class="btn-primary">Sign Up</router-link>
-        </div>
-      </div>
-    </nav>
-
+    <Navbar />
     <!-- ================= HERO SECTION ================= -->
     <section class="hero">
       <div class="hero-content">
@@ -39,9 +12,9 @@
           scientific work.
         </p>
 
-        <router-link to="/research" class="hero-btn"
+        <!-- <router-link to="/research" class="hero-btn"
           >Explore Research</router-link
-        >
+        > -->
       </div>
     </section>
 
@@ -108,8 +81,12 @@
 </template>
 
 <script>
+import Navbar from "@/components/navbar.vue";
 export default {
   name: "HomePage",
+  components: {
+    Navbar,
+  },
   data() {
     return {
       recentResearch: [
@@ -188,112 +165,10 @@ a {
   text-decoration: none;
   color: inherit;
 }
-
-/* ================= NAVBAR ================= */
-.navbar {
-  background: #ffffff;
-  border-bottom: 1px solid #e2e2e2;
-  padding: 15px 0;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-}
-
-.nav-container {
-  max-width: 1400px;
-  margin: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 30px;
-  padding: 0 20px;
-}
-
-.logo {
-  font-size: 28px;
-  font-weight: bold;
-  color: #1b396a;
-}
-
-.tagline {
-  font-size: 12px;
-  color: #555;
-  display: block;
-}
-
-.nav-links {
-  display: flex;
-  gap: 25px;
-}
-
-.nav-link {
-  font-weight: 500;
-  color: #333;
-  transition: 0.3s;
-}
-
-.nav-link:hover {
-  color: #1b396a;
-}
-
-.nav-actions {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-}
-
-.search-box {
-  display: flex;
-  align-items: center;
-  background: #f1f1f1;
-  border-radius: 6px;
-  overflow: hidden;
-}
-
-.search-box input {
-  border: none;
-  background: transparent;
-  padding: 8px 12px;
-  width: 160px;
-  outline: none;
-}
-
-.search-box button {
-  background: #1b396a;
-  color: white;
-  padding: 8px 12px;
-  border: none;
-  cursor: pointer;
-}
-
-.btn-primary,
-.btn-outline {
-  padding: 8px 16px;
-  border-radius: 6px;
-  font-size: 14px;
-  cursor: pointer;
-}
-
-.btn-primary {
-  background: #1b396a;
-  color: white;
-}
-
-.btn-outline {
-  border: 1px solid #1b396a;
-  color: #1b396a;
-  background: transparent;
-}
-
-.btn-outline:hover {
-  background: #1b396a;
-  color: white;
-}
-
 /* ================= HERO SECTION ================= */
 .hero {
   background: linear-gradient(to right, #eef3fc, #ffffff);
-  padding: 90px 20px;
+  padding: 20px 20px;
   text-align: center;
   border-bottom: 1px solid #ddd;
 }
@@ -331,7 +206,7 @@ a {
 
 /* ================= RESEARCH SECTION ================= */
 .research {
-  padding: 70px 20px;
+  padding: 20px 20px;
   max-width: 1400px;
   margin: auto;
 }

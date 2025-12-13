@@ -1,4 +1,5 @@
 <template>
+  <Navbar :showSearch="false" />
   <div class="about">
 
     <!-- HEADER -->
@@ -90,8 +91,13 @@
 </template>
 
 <script>
+  import Navbar from "@/components/navbar.vue";
+
 export default {
   name: "AboutPage",
+  components: {
+    Navbar,
+  },
 };
 </script>
 
@@ -107,7 +113,7 @@ export default {
 /* ================== HEADER ================== */
 .about-header {
   text-align: center;
-  padding: 70px 20px;
+  padding: 20px 20px;
   background: linear-gradient(to right, #eef3fc, #ffffff);
   border-bottom: 1px solid #dcdcdc;
 }
@@ -115,7 +121,7 @@ export default {
 .about-header h1 {
   font-size: 42px;
   color: #1b396a;
-  margin-bottom: 10px;
+  margin-bottom: 5px;
   font-weight: 700;
 }
 
@@ -127,18 +133,18 @@ export default {
 /* ================== CONTENT ================== */
 .about-content {
   max-width: 1100px;
-  margin: 50px auto;
+  margin: 20px auto;
   padding: 0 20px;
 }
 
 .content-block {
-  margin-bottom: 45px;
+  margin-bottom: 20px;
 }
 
 .content-block h2 {
   font-size: 26px;
   color: #1b396a;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
   font-weight: 600;
 }
 

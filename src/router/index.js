@@ -3,11 +3,11 @@ import Login from "../components/login.vue";
 import Signup from "../components/signup.vue";
 import ForgotPassword from "../components/forgot-pass.vue";
 import home from "@/views/home.vue";
-import about from "@/views/about.vue";
-import policies from "@/views/policies.vue";
-import authorDashboard from "@/views/authorDashboard.vue";
-import reviewerDashboard from "@/views/reviewerDashboard.vue";
-import editorDshboard from "@/views/editorDshboard.vue";
+import about from "@/components/about.vue";
+import policies from "@/components/policies.vue";
+import author from "@/views/author.vue";
+import reviewer from "@/views/reviewer.vue";
+import editor from "@/views/editor.vue";
 
 const routes = [
   { path: "/login", name: "Login", component: Login },
@@ -33,19 +33,19 @@ const routes = [
     component: policies,
   },
   {
-    path: "/authorDashboard",
-    name: "authorDashboard",
-    component: authorDashboard,
+    path: "/author",
+    name: "author",
+    component: author,
   },
   {
-    path: "/reviewerDashboard",
-    name: "reviewerDashboard",
-    component: reviewerDashboard,
+    path: "/reviewer",
+    name: "reviewer",
+    component: reviewer,
   },
   {
-    path: "/editorDshboard",
-    name: "editorDshboard",
-    component: editorDshboard,
+    path: "/editor",
+    name: "editor",
+    component: editor,
   },
 ];
 
